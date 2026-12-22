@@ -20,6 +20,7 @@ Project pages: [cir0cuit.dev](https://cir0cuit.dev)
 
 - [plasma-terminal-widget](https://github.com/Cir0cuit/plasma-terminal-widget) ([page](https://cir0cuit.dev/terminal-widget)): a terminal emulator that lives on the KDE Plasma 6 desktop as an ordinary widget.
 - [plasma-mobility-center](https://github.com/Cir0cuit/plasma-mobility-center) ([page](https://cir0cuit.dev/mobility-center)): laptop quick controls as a KDE Plasma 6 desktop widget.
+- [plasma-super-launchbox](https://github.com/Cir0cuit/plasma-super-launchbox) ([page](https://cir0cuit.dev/super-launchbox)): a KDE Plasma 6 widget that starts your own scripts and programs, each one the way it needs to run.
 - [galaxybook4-audio](https://github.com/Cir0cuit/galaxybook4-audio) and [galaxybook4-light-sensor-fix](https://github.com/Cir0cuit/galaxybook4-light-sensor-fix) ([page](https://cir0cuit.dev/galaxybook4-linux)): all four speakers, bit-perfect hi-res headphones and working automatic brightness on the Samsung Galaxy Book4 Ultra under Linux.
 
 ### [Apps](https://cir0cuit.dev/apps)
