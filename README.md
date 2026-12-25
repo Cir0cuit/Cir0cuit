@@ -15,13 +15,14 @@ Project pages: [cir0cuit.dev](https://cir0cuit.dev)
 - [Flipper-Zero-MCP](https://github.com/Cir0cuit/Flipper-Zero-MCP) ([page](https://cir0cuit.dev/flipper-zero-mcp)): MCP server for the Flipper Zero.
 - [claude-code-termux](https://github.com/Cir0cuit/claude-code-termux) ([page](https://cir0cuit.dev/claude-code-termux)): run the official Claude Code native binary directly in Termux on Android, without proot or a Linux distro container.
 - [skillqa](https://github.com/Cir0cuit/skillqa) ([page](https://cir0cuit.dev/skillqa)): Skill Quality Assurance for Claude Code: tells you whether a skill, plugin or MCP server is worth having.
+- [claude-exchange](https://github.com/Cir0cuit/claude-exchange) ([page](https://cir0cuit.dev/claude-exchange)): connects the Claude Code installs on all your computers and operating systems, so that they search each other's sessions, compare their setups and hand over work.
 
 ### [Linux & KDE Plasma](https://cir0cuit.dev/linux-kde-plasma)
 
 - [plasma-terminal-widget](https://github.com/Cir0cuit/plasma-terminal-widget) ([page](https://cir0cuit.dev/terminal-widget)): a terminal emulator that lives on the KDE Plasma 6 desktop as an ordinary widget.
 - [plasma-mobility-center](https://github.com/Cir0cuit/plasma-mobility-center) ([page](https://cir0cuit.dev/mobility-center)): laptop quick controls as a KDE Plasma 6 desktop widget.
 - [plasma-super-launchbox](https://github.com/Cir0cuit/plasma-super-launchbox) ([page](https://cir0cuit.dev/super-launchbox)): a KDE Plasma 6 widget that starts your own scripts and programs, each one the way it needs to run.
-- [galaxybook4-audio](https://github.com/Cir0cuit/galaxybook4-audio) and [galaxybook4-light-sensor-fix](https://github.com/Cir0cuit/galaxybook4-light-sensor-fix) ([page](https://cir0cuit.dev/galaxybook4-linux)): all four speakers, bit-perfect hi-res headphones and working automatic brightness on the Samsung Galaxy Book4 Ultra under Linux.
+- [galaxybook4-audio](https://github.com/Cir0cuit/galaxybook4-audio), [galaxybook4-light-sensor-fix](https://github.com/Cir0cuit/galaxybook4-light-sensor-fix) and [galaxybook4-battery-fix](https://github.com/Cir0cuit/galaxybook4-battery-fix) ([page](https://cir0cuit.dev/galaxybook4-linux)): all four speakers, bit-perfect hi-res headphones, working automatic brightness and battery detection after a start on battery power on the Samsung Galaxy Book4 Ultra under Linux.
 
 ### [Apps](https://cir0cuit.dev/apps)
 
